@@ -1,6 +1,12 @@
 # Kuklaci Ajan Ekibi
 
+![Kuklacı Ajan Ekibi: yönetici, usta, işçi, denetçi](gorseller/kapak.png)
+
 Tek yapay zeka yerine küçük bir ekip kurmak için hazır şablonlar. Claude Code yönetir, gerekince işi alt ajanlara veya Codex'e verir.
+
+**[Kuruluma geç](#kurulum)** · [Ekip kuralı](EKIP-KURALI.md) · [Ajan dosyaları](agents) · [YouTube](https://www.youtube.com/@kuklaciai)
+
+Claude Code &nbsp;|&nbsp; Codex isteğe bağlı &nbsp;|&nbsp; [MIT lisansı](LICENSE)
 
 ## Ekip mantığı
 
