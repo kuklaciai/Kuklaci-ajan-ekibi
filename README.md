@@ -4,14 +4,14 @@ Tek yapay zeka yerine küçük bir ekip kurmak için hazır şablonlar. Claude C
 
 ## Ekip mantığı
 
-Takım oyunu gibi düşün. Herkes aynı rolü seçerse maç kaybedilir.
+Her ajanın işi ayrıdır. Biri planlar, biri yapar, biri kontrol eder.
 
-| Rol | Oyundaki karşılığı | Ne yapar | Hangi model |
-|---|---|---|---|
-| Yönetici | Takım kaptanı | Planlar, böler, son kararı verir | En güçlü modelin |
-| Usta | Ana hasar karakteri | Zor parçayı yapar | Güçlü model |
-| İşçi | Kaynak toplayan | Basit ve tekrarlı işi yapar | Hızlı ve ucuz model |
-| Denetçi | Destek | Hata arar, hiçbir şeyi değiştirmez | Güçlü model, temiz gözle |
+| Rol | Ne yapar | Hangi model |
+|---|---|---|
+| Yönetici | Planlar, böler, son kararı verir | En güçlü modelin |
+| Usta | Zor parçayı yapar | Güçlü model |
+| İşçi | Basit ve tekrarlı işi yapar | Hızlı ve ucuz model |
+| Denetçi | Hata arar, hiçbir şeyi değiştirmez | Güçlü model, temiz gözle |
 
 ## Kurulum
 
